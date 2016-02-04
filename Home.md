@@ -24,5 +24,5 @@ Usage Guide
 [[Databases|Database]]
 [[Collections|Collections]]
 [[Cursors|Cursors]]
-[[Object IDs|ObjectID]]
+[[Object IDs|Object ID]]
 [[Grid FS|Grid FS]]

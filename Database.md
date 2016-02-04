@@ -1,5 +1,12 @@
 You will need a Mongo database connection object for these methods. See [[Connection|Connection]].
 
+__Methods:__
+
+ - [[listCollections|Database#listCollections]]
+ - [[get_col|Database#get_col]]
+ - [[add_user|Database#add_user]]
+ - [[auth|Database#auth]]
+
 ## Collections
 
 ### :listCollections

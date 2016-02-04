@@ -139,26 +139,71 @@ local gridfs_file, err = gridfs:new(meta)
 
 ### :read
 
-n, err = gridfs_file:read(size, offset)
+Read a file.
 
-Returns number of bytes read from mongodb, or nil with error message.
+__Parameters__
 
-offset start from 0
-n, err = gridfs_file:write(buf, offset, size)
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+size|The number of bytes to read|none|Yes|
+offset|Position to start the read|0|No|
 
-Returns number of bytes written into mongodb, or nil with error message.
+__Returns__
 
-offset is the file offset(should not beyond the end of the file), starting from 0.
-size is the number of bytes to be written.
+Number of bytes read, or nil with error message.
+
+```lua
+local n, err = gridfs_file:read(size, offset)
+```
+
+### :write
+
+Write a file.
+
+__Parameters__
+
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+buf|File buffer?|none|Yes|
+offset|Position to start the write|0|No|
+size|The number of bytes to be written|none|Yes|
+
+__Returns__
+
+Returns number of bytes written, or nil with error message.
+
+```lua
+local n, err = gridfs_file:write(buf, offset, size)
+```
 
 ### :flush
 
-gridfs_file:flush()
-
 Flushes cached data in memory to the database. Should always be called at the end of a file write.
+
+__Parameters__
+
+None
+
+__Returns__
+
+Nothing
+
+```lua
+gridfs_file:flush()
+```
 
 ### :update_md5
 
-bool, err = gridfs_file:update_md5()
-
 Hashes the file content and updates the md5 in file collection.
+
+__Parameters__
+
+None
+
+__Returns__
+
+True on success, or False and error message
+
+```lua
+local bool, err = gridfs_file:update_md5()
+```

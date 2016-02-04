@@ -1,4 +1,4 @@
-Requring the module will return a function that connects to mongod when called (see below).
+Requring the module will return a function that Mongo connection object when called (see below).
 
 ```lua
 local mongol = require "resty.mongol"

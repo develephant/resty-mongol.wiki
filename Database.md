@@ -98,3 +98,21 @@ A gridfs object.
 ```lua
 local gridfs = db:get_gridfs( fs )
 ```
+
+## Maintenance
+
+### :dropDatabase
+
+Removes the selected database, and all related collections.
+
+__Parameters__
+
+None
+
+__Returns__
+
+Nothing
+
+```lua
+db:dropDatabase()
+```

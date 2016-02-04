@@ -81,7 +81,7 @@ local batch =
 }
 ```
 
-See Also: [[Update|Update]]
+See Also: [[Update|#Update]]
 
 __Returns__
 

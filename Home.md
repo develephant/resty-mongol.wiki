@@ -1,7 +1,7 @@
 lua-resty-mongol
 ================
 
-Native Lua Mongodb driver which supports both luasocket and ngx_lua based on the cosocket API
+__Native Lua Mongodb driver__ which supports both luasocket and ngx_lua based on the cosocket API
 
 Thanks to project Mongol by daurnimator
 

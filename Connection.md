@@ -1,4 +1,4 @@
-Requring the module will return a function that creates a MongoDB __object__ when called:
+Requring the module will return a function that creates a Mongo __object__ when called:
 
 ```lua
 local mongol = require "resty.mongol"
@@ -16,8 +16,8 @@ __Parameters__
 
 |Name|Description|Default|Required|
 |----------|-----------|-------|--------|
-|host|The MongoDB host address|"localhost"|No|
-|port|The MongoDB port number|27017|No|
+|host|The Mongo host address|"localhost"|No|
+|port|The Mongo port number|27017|No|
 
 __Returns__
 
@@ -29,7 +29,7 @@ local ok, err = mongo:connect( host, port )
 
 ### :databases
 
-Get available databases from this instance.
+Get available databases from this Mongo instance.
 
 __Parameters__
 
@@ -48,14 +48,12 @@ A Lua table array describing databases on the server.
 ```lua
 local dbs = mongo:databases()
 for _, db in ipairs( dbs ) do
-  print( db.name )
+  ngx.say( db.name )
 end
 ```
 ### :set_db_handle
 
-Select a database to use.
-
-Connect to the mongod service.
+Select a Mongo database to use.
 
 __Parameters__
 
@@ -68,9 +66,42 @@ __Returns__
 Mongo database object, or nil.
 
 ```lua
-local db = conn:new_db_handle( database_str )
+local db = mongo:new_db_handle( database_str )
 ```
 
+### :close
+
+Close the connection to the Mongo instance.
+
+__Parameters__
+
+None
+
+__Returns__
+
+On success returns 1, or nil and error message.
+
+```lua
+local ok, err = mongo:close()
+```
+
+### :set_timeout
+
+Sets socket connecting, reading, writing timeout value, unit is milliseconds.
+
+__Parameters__
+
+|Name|Description|Default|Required|
+|----------|-----------|-------|--------|
+|timeout_ms|The socket timeout in milliseconds|30000|No|
+
+__Returns__
+
+On success returns 1, or nil and error message.
+
+```lua
+local ok, err = mongo:timeout( timeout_ms )
+```
 ####ok,err = conn:set_timeout(msec)
 Sets socket connecting, reading, writing timeout value, unit is milliseconds.
 
@@ -86,11 +117,6 @@ Returns the socket reused times.
 
 In case of success, returns times. In case of errors, returns nil with a string describing the error.
 
-####ok,err = conn:close()
-Closes the connection.
-
-In case of success, returns 1. In case of errors, returns nil with a string describing the error.
-
 ####bool, hosts = conn:ismaster()
 Returns a boolean indicating if this is the master server and a table of other hosts this server is replicating with
 or `nil, err` on failure.
@@ -101,17 +127,5 @@ or `nil , errmsg` on failure.
 
 The returned connection object may be this connection object itself.
 
-####databases = conn:databases ( )
-Returns a table describing databases on the server.
-
-|Namespace|Type|
-|---------|----|
-|`databases.name`|String|
-|`databases.empty`|Boolean|
-|`databases.sizeOnDisk`|Number|
-
 ####conn:shutdown()
-Shutsdown the server. Returns nothing.
-
-####db = conn:new_db_handle(database_name)
-Returns a database object, or nil.
+Shuts down the server. Returns nothing.

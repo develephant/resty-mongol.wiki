@@ -1,8 +1,8 @@
 ## Collections
 
-You will need a Mongo database object for these methods. See [Connection](Connection).
+You will need a Mongo database connection object for these methods. See [Connection](Connection).
 
-### listCollections
+### :listCollections
 
 List the collections for the currently selected database.
 
@@ -37,4 +37,64 @@ A collection object, or nil.
 
 ```lua
 local collection = db:get_col( collection_name )
+```
+
+## Authentication
+
+### :add_user
+
+Adds a database User for authentication.
+
+__Parameters__
+
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+|username|A string name for the database User|none|Yes|
+|password|A string password for the database User|none|Yes|
+
+__Returns__
+
+On success returns 1, or nil and error message.
+
+```lua
+local ok, err = db:add_user( username, password )
+```
+
+### :auth
+
+Authenticates a User with the database.
+
+__Parameters__
+
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+|username|A string name for the database User|none|Yes|
+|password|A string password for the database User|none|Yes|
+
+__Returns__
+
+On success returns 1, or nil and error message.
+
+```lua
+local ok, err = db:auth( username, password )
+```
+
+## GridFS
+
+### :get_gridfs
+
+Usage unknown.
+
+__Parameters__
+
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+|fs|Usage unknown|?|?|
+
+__Returns__
+
+A gridfs object.
+
+```lua
+local gridfs = db:get_gridfs( fs )
 ```

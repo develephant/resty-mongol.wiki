@@ -1,13 +1,9 @@
-Requring the module will return a function that creates a Mongo connection object when called:
+Requring the module will return a function that creates a Mongo __connection object__ when called:
 
 ```lua
 local mongol = require "resty.mongol"
 local connection = mongol() -- return a connection object
 ```
-
-__Returns:__
-
-A mongodb connection object.
 
 Connection
 ----------

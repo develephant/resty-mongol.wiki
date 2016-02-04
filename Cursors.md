@@ -1,1 +1,1 @@
-These methods require a collection object. See [[Databases|Databases#:get_col]].
+These methods require a collection object. See [[Database|Database#:get_col]].

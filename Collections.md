@@ -124,6 +124,11 @@ __Returns__
 
 A single element array, or nil.
 
+```lua
+local res = collection:find( query, returnfields )
+local record = res[1]
+```
+
 ### :query
 
 Performs a document search query. This method _does not_ return a Cursor.

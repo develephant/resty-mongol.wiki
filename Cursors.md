@@ -1,5 +1,12 @@
 These methods require a cursor object. See [[Collections|Collections#cursor]].
 
+__Methods:__
+
+ - [[next|Cursors#next]]
+ - [[limit|Cursors#limit]]
+ - [[sort|Cursors#sort]]
+ - [[pairs|Cursors#pairs]]
+
 ## Advancing
 
 ### :next

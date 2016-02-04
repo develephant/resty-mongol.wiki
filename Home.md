@@ -24,4 +24,4 @@ Credits
 
 Thanks to project Mongol by daurnimator
 
-copied and relicensed with permission from git://github.com/bigplum/lua-resty-mongol.git
+Copied and relicensed with permission from git://github.com/bigplum/lua-resty-mongol.git

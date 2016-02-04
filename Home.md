@@ -19,10 +19,10 @@ __OR__
 Usage Guide
 -----------
 
-[[Installation|Installation]]
-[[Connecting|Connection]]
-[[Databases|Database]]
-[[Collections|Collections]]
-[[Cursors|Cursors]]
-[[Object IDs|Object ID]]
-[[Grid FS|Grid FS]]
+#### [[Installation|Installation]]
+#### [[Connecting|Connection]]
+#### [[Databases|Database]]
+#### [[Collections|Collections]]
+#### [[Cursors|Cursors]]
+#### [[Object IDs|Object ID]]
+#### [[Grid FS|Grid FS]]

@@ -185,7 +185,7 @@ A document query cursor.
 local cursor = collection:find( query, returnfields, num_each_query )
 ```
 
-__See Also: [[Cursors|Cursors]].
+__See Also: [[Cursor Objects|Cursors]]__.
 
 ### :getmore
 

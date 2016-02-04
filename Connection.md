@@ -100,32 +100,86 @@ __Returns__
 On success returns 1, or nil and error message.
 
 ```lua
-local ok, err = mongo:timeout( timeout_ms )
+local ok, err = mongo:set_timeout( timeout_ms )
 ```
-####ok,err = conn:set_timeout(msec)
-Sets socket connecting, reading, writing timeout value, unit is milliseconds.
 
-In case of success, returns 1. In case of errors, returns nil with a string describing the error.
+### :set_keepalive
 
-####ok,err = conn:set_keepalive(msec, pool_size)
 Keeps the socket alive for `msec` by ngx_lua cosocket.
 
-In case of success, returns 1. In case of errors, returns nil with a string describing the error.
+__Parameters__
 
-####times,err = conn:get_reused_times()
-Returns the socket reused times.
+|Name|Description|Default|Required|
+|----------|-----------|-------|--------|
+|msec|The socket keep-alive in milliseconds|30000|No|
+|pool_size|The size of the keep-alive socket pool|none|No|
 
-In case of success, returns times. In case of errors, returns nil with a string describing the error.
+__Returns__
 
-####bool, hosts = conn:ismaster()
-Returns a boolean indicating if this is the master server and a table of other hosts this server is replicating with
-or `nil, err` on failure.
+On success returns 1, or nil and error message.
 
-####newconn = conn:getprimary ( [already_checked] )
-Returns a new connection object that is connected to the primary server
-or `nil , errmsg` on failure.
+```lua
+local ok, err = mongo:set_keepalive( msec, pool_size )
+```
 
-The returned connection object may be this connection object itself.
+### :get_reused_times
 
-####conn:shutdown()
-Shuts down the server. Returns nothing.
+Returns the how many times this socket has been reused (see `set_keepalive`).
+
+__Parameters__
+
+None
+
+__Returns__
+
+On success returns times reused, or nil and error message.
+
+```lua
+local times_reused, err = mongo:get_reused_times()
+```
+
+### :ismaster
+
+Returns a boolean indicating if this is the master server and a table of other hosts this server is replicating with.
+
+__Parameters__
+
+None
+
+__Returns__
+
+On success returns Boolean and a table of hosts, or nil and error message.
+
+```lua
+local is_master, hostsOrErr = mongo:get_reused_times()
+```
+
+### :getprimary
+
+Returns a new connection object that is connected to the primary server.
+
+__Parameters__
+
+|Name|Description|Default|Required|
+|----------|-----------|-------|--------|
+|already_checked|Boolean (usage unknown)|?|No|
+
+__Returns__
+
+On success returns connection object, or nil and error message.
+
+```lua
+local new_conn, err = mongo:getprimary()
+```
+
+### :shutdown
+
+Shuts down the Mongo database server. 
+
+__Parameters__
+
+None
+
+__Returns__
+
+Nothing

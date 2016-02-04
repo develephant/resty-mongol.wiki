@@ -2,13 +2,15 @@ Each Mongo document contains a special __Object ID__ object (`_id`).
 
 ### :tostring
 
+The object id string representation
+
 __Parameters__
 
 None
 
 __Returns__
 
-The object id string representation
+A string
 
 ```lua
 local id_str = doc._id:tostring()

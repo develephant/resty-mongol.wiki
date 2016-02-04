@@ -1,5 +1,13 @@
 Each Mongo document contains a special __Object ID__ object (`_id`).
 
+__Methods:__
+
+ - [[tostring|Object-ID#tostring]]
+ - [[get_ts|Object-ID#get_ts]]
+ - [[get_pid|Object-ID#get_pid]]
+ - [[get_hostname|Object-ID#get_hostname]]
+ - [[get_inc|Object-ID#get_inc]]
+
 ### :tostring
 
 The object id string representation.

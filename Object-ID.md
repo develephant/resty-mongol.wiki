@@ -1,4 +1,4 @@
-Each record contains a special __Object ID__ object.
+Each Mongo document contains a special __Object ID__ object.
 
 ### :tostring
 
@@ -11,7 +11,7 @@ __Returns__
 The object id string representation
 
 ```lua
-local id_str = record.objectId:tostring()
+local id_str = doc.objectId:tostring()
 ```
 
 ### :get_ts
@@ -27,7 +27,7 @@ __Returns__
 Timestamp
 
 ```lua
-local ts = record.objectId:get_ts()
+local ts = doc.objectId:get_ts()
 ```
 
 ### :get_pid
@@ -43,7 +43,7 @@ __Returns__
 A process id.
 
 ```lua
-local pid = record.objectId:get_pid()
+local pid = doc.objectId:get_pid()
 ```
 
 ### :get_hostname
@@ -59,7 +59,7 @@ __Returns__
 A hostname
 
 ```lua
-local hostname = record.objectId:get_hostname()
+local hostname = doc.objectId:get_hostname()
 ```
 
 ### :get_inc
@@ -75,5 +75,5 @@ __Returns__
 Unknown
 
 ```lua
-local inc = record.objectId:get_inc()
+local inc = doc.objectId:get_inc()
 ```

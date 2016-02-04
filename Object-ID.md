@@ -1,4 +1,4 @@
-Each Mongo document contains a special __Object ID__ object.
+Each Mongo document contains a special __Object ID__ object (`_id`).
 
 ### :tostring
 

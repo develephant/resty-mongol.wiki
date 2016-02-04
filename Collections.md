@@ -134,8 +134,10 @@ __Return Fields__
 
 Limit or show fields by providing a table file flags:
 
-0 = hide field
-1 = show field
+|Flag|Action|
+|----|------|
+|0|Hide field|
+|1|Show field|
 
 ```lua
 -- The following settings will only show the username and country fields.

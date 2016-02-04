@@ -163,6 +163,42 @@ for _, doc in ipairs( docs ) do
 end
 ```
 
+## Maintenance
+
+### :count
+
+Get a collection count based on a query.
+
+__Parameters__
+
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+|query|A table query|none|Yes|
+
+__Returns__
+
+Number
+
+```lua
+local count = collection:count( query )
+```
+
+### :drop
+
+Removes collection and all related documents.
+
+__Parameters__
+
+None
+
+__Returns__
+
+On success 1, or nil and error message
+
+```lua
+local ok, err = collection:drop()
+```
+
 ## Cursor
 
 ### :find

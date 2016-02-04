@@ -37,7 +37,7 @@ None
 
 __Returns__
 
-A Lua table describing databases on the server.
+A Lua table array describing databases on the server.
 
 |Namespace|Type|
 |---------|----|
@@ -47,6 +47,9 @@ A Lua table describing databases on the server.
 
 ```lua
 local dbs = mongo:databases()
+for _, db in ipairs( dbs ) do
+  print( db.name )
+end
 ```
 ### :set_db_handle
 

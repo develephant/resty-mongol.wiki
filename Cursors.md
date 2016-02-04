@@ -1,1 +1,1 @@
-These methods require a collection object. See [[Database|Database#:get_col]].
+These methods require a cursor object. See [[Collections|Collections#:find]].

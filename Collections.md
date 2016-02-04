@@ -1,4 +1,4 @@
-You will need a collection object for these methods. See [:get_col()](Database#get_col).
+You will need a collection object for these methods. See [Database](Database).
 
 ## Add
 

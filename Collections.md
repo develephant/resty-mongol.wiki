@@ -70,6 +70,8 @@ __Queries__
 
 For batch queries include the following table structure for each entry:
 
+`{ q=<Table>, u=<Table>, upsert=<Boolean>, multi=<Boolean> }`
+
 ```lua
 --== q=query | u=update
 local batch = 

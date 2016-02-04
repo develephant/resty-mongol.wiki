@@ -1,8 +1,8 @@
 Requring the module will return a function that connects to mongod when called (see below).
 
 ```lua
-mongol = require "resty.mongol"
-conn = mongol( host, port ) -- return a connection object
+local mongol = require "resty.mongol"
+local connection = mongol() -- return a connection object
 ```
 
 __Returns:__
@@ -14,7 +14,7 @@ Connection
 
 ### :connect
 
-Connect to the mongod service.
+Connect to a Mongo instance.
 
 __Parameters__
 
@@ -25,12 +25,33 @@ __Parameters__
 
 __Returns__
 
-Mongo database object, or nil and error message.
+On success returns 1, or nil and error message.
 
 ```lua
-local ok, err = conn:connect(host, port)
+local ok, err = conn:connect( host, port )
 ```
 
+### :databases
+
+Get available databases from this instance.
+
+__Parameters__
+
+None
+
+__Returns__
+
+A Lua table describing databases on the server.
+
+|Namespace|Type|
+|---------|----|
+|`databases.name`|String|
+|`databases.empty`|Boolean|
+|`databases.sizeOnDisk`|Number|
+
+```lua
+local ok, err = conn:connect( host, port )
+```
 ### :set_db_handle
 
 Select a database to use.

@@ -7,8 +7,12 @@ __Page contents:__
  - [[update_all|Collections#update_all]]
  - [[find_one|Collections#find]]
  - [[query|Collections#query]]
+ - [[delete|Collections#delete]]
  - [[count|Collections#count]]
  - [[drop|Collections#drop]]
+ - [[find|Collections#find]]
+ - [[getmore|Collections#getmore]]
+ - [[kill_cursors|Collections#kill_cursors]]
 
 
 ## Add

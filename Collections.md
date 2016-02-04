@@ -159,7 +159,7 @@ __Parameters__
 
 __Returns__
 
-A binary id, array of documents, and query `info`. Or nil and error message.
+A binaryId (usage unknown), table array of documents, and query `info`. Or nil and error message.
 
 The __info__ table:
 
@@ -176,6 +176,32 @@ local id, result, info = collection:query( query, returnfields, startIndex, resu
 for _, doc in ipairs( docs ) do
   print( doc._id )
 end
+```
+
+## Remove
+
+### :delete
+
+Remove a document or documents.
+
+__Parameters__
+
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+|selector|A document query (table)|none|Yes|
+|singleRemove|Only remove the first occurrence|false|No|
+|safe|Issue a cmd `getlasterror` to server to query the result|false|No|
+
+__Returns__
+
+On success returns rows deleted, or nil and error message.
+
+__OR__
+
+If `safe` is set to `true` then success is -1 or `getlasterror` result.
+
+```lua
+local rows, err = collection:delete( selector, singleRemove, safe )
 ```
 
 ## Maintenance
@@ -274,32 +300,6 @@ Nothing
 
 ```lua
 collection:kill_cursors( cursor_ids )
-```
-
-## Remove
-
-### :delete
-
-Remove a document or documents.
-
-__Parameters__
-
-|Name|Description|Default|Required|
-|----|-----------|-------|--------|
-|selector|A document query (table)|none|Yes|
-|singleRemove|Only remove the first occurrence|false|No|
-|safe|Issue a cmd `getlasterror` to server to query the result|false|No|
-
-__Returns__
-
-On success returns rows deleted, or nil and error message.
-
-__OR__
-
-If `safe` is set to `true` then success is -1 or `getlasterror` result.
-
-```lua
-local rows, err = collection:delete( selector, singleRemove, safe )
 ```
 
 ## Aggregation

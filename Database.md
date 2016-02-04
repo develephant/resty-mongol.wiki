@@ -6,6 +6,8 @@ __Methods:__
  - [[get_col|Database#get_col]]
  - [[add_user|Database#add_user]]
  - [[auth|Database#auth]]
+ - [[get_gridfs|Database#get_gridfs]]
+ - [[dropDatabase|Database#dropDatabase]]
 
 ## Collections
 

@@ -1,5 +1,10 @@
 You will need a collection object for these methods. See [Database](Database).
 
+__Page contents:__
+
+[[insert|#:insert]]
+[[update|#:update]]
+
 ## Add
 
 ### :insert

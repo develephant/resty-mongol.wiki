@@ -93,7 +93,7 @@ local res, err = collection:update_all( queries, ordered, writeConcern )
 
 ## Get
 
-### :find
+### :find_one
 
 Find a single document.
 
@@ -125,7 +125,7 @@ __Returns__
 A single element array, or nil.
 
 ```lua
-local res = collection:find( query, returnfields )
+local res = collection:find_one( query, returnfields )
 local record = res[1]
 ```
 
@@ -184,6 +184,8 @@ A document query cursor.
 ```lua
 local cursor = collection:find( query, returnfields, num_each_query )
 ```
+
+__See Also: [[Cursors|Cursors]].
 
 ### :getmore
 

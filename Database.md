@@ -1,5 +1,7 @@
 ## Collections
 
+You will need a Mongo database object for these methods. See [Connection](Connection).
+
 ### listCollections
 
 List the collections for the currently selected database.

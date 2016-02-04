@@ -19,9 +19,10 @@ __OR__
 Usage Guide
 -----------
 
-[[Connecting to Mongo|Connection]]
+[[Installation|Installation]]
+[[Connecting|Connection]]
 [[Databases|Database]]
 [[Collections|Collections]]
 [[Cursors|Cursors]]
-[[Object IDs|ObjectId]]
+[[Object IDs|ObjectIds]]
 [[Grid FS|Grid FS]]

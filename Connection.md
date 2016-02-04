@@ -14,6 +14,9 @@ __Methods:__
  - [[set_timeout|Connection#set_timeout]]
  - [[set_keepalive|Connection#set_keepalive]]
  - [[get_reused_times|Connection#get_reused_times]]
+ - [[ismaster|Connection#ismaster]]
+ - [[getprimary|Connection#getprimary]]
+ - [[shutdown|Connection#shutdown]]
  
 
 Connection

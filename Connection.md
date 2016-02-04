@@ -176,7 +176,7 @@ local new_conn, err = mongo:getprimary()
 
 Shuts down the Mongo database server. 
 
-___You probably don't want to use this. See [:close](:close) instead.___
+___You probably don't want to use this. See [:close()](#close) instead.___
 
 __Parameters__
 

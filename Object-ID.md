@@ -11,7 +11,7 @@ __Returns__
 The object id string representation
 
 ```lua
-local id_str = doc.objectId:tostring()
+local id_str = doc._id:tostring()
 ```
 
 ### :get_ts
@@ -27,7 +27,7 @@ __Returns__
 Timestamp
 
 ```lua
-local ts = doc.objectId:get_ts()
+local ts = doc._id:get_ts()
 ```
 
 ### :get_pid
@@ -43,7 +43,7 @@ __Returns__
 A process id.
 
 ```lua
-local pid = doc.objectId:get_pid()
+local pid = doc._id:get_pid()
 ```
 
 ### :get_hostname
@@ -59,7 +59,7 @@ __Returns__
 A hostname
 
 ```lua
-local hostname = doc.objectId:get_hostname()
+local hostname = doc._id:get_hostname()
 ```
 
 ### :get_inc
@@ -75,5 +75,5 @@ __Returns__
 Unknown
 
 ```lua
-local inc = doc.objectId:get_inc()
+local inc = doc._id:get_inc()
 ```

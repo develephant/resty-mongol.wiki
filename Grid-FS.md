@@ -18,16 +18,40 @@ A gridfs file object.
 local gridfs_file = gridfs:find_one( fields )
 ```
 
-gridfs_file = gridfs:find(fields)
+### :find
 
-Returns a list of gridfs file objects.
+__Parameters__
 
-gridfs_file = gridfs:remove(fields, continue_on_err, safe)
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+fields|Unknown usage|?|Yes|
 
-Returns number of files been deleted, or nil with error message.
+__Returns__
 
-singleRemove if set to 1, the database will remove only the first matching document in the collection. Otherwise all matching documents will be removed. Default to 0
-safe can be a boolean or integer, defaults to 0. If 1, the program will issue a cmd getlasterror to server to query the result. If false, return value n would always be -1
+A list of gridfs file objects.
+
+```lua
+local gridfs_file = gridfs:find( fields )
+```
+
+### :remove
+
+__Parameters__
+
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+fields|Unknown usage|?|Yes|
+singleRemove|Remove only the first result|0|No|
+safe|Issues a cmd getlasterror|0|No|
+
+__Returns__
+
+Number of files been deleted, or nil with error message
+
+```lua
+local n, err = gridfs:remove(fields, continue_on_err, safe)
+```
+
 bool = gridfs:get(file_handler, fields)
 
 Writes first object matches fields into file_handler. This API will malloc a buffer in file size in memory.

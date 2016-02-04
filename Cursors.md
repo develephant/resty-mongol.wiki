@@ -47,7 +47,12 @@ __Parameters__
 
 __Field and Direction__
 
-Provide a table for the `field` parameter. Use 1 for ascending sort, and -1 for descending sort.
+Provide a table for the `field` parameter. 
+
+|Flag|Sort Order|
+|----|----------|
+|\<field\>=1|Ascending sort|
+|\<field\>=-1|Descending sort|
 
 ```lua
 -- Sort on username ascending

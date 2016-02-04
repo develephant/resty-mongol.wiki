@@ -7,6 +7,9 @@ __Page contents:__
  - [[update_all|Collections#update_all]]
  - [[find_one|Collections#find]]
  - [[query|Collections#query]]
+ - [[count|Collections#count]]
+ - [[drop|Collections#drop]]
+
 
 ## Add
 

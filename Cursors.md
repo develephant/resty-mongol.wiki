@@ -61,6 +61,8 @@ Provide a table for the `field` parameter.
 { username = 1 }
 -- Sort on age descending
 { age = -1 }
+-- Sort age ascending and last_log descending
+{ age = 1, last_log=-1 }
 ```
 
 __Returns__

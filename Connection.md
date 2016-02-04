@@ -5,6 +5,17 @@ local mongol = require "resty.mongol"
 local mongo = mongol() -- return a connection object
 ```
 
+__Methods:__
+
+ - [[connect|Connection#connect]]
+ - [[databases|Connection#databases]]
+ - [[set_db_handle|Connection#set_db_handle]]
+ - [[close|Connection#close]]
+ - [[set_timeout|Connection#set_timeout]]
+ - [[set_keepalive|Connection#set_keepalive]]
+ - [[get_reused_times|Connection#get_reused_times]]
+ 
+
 Connection
 ----------
 

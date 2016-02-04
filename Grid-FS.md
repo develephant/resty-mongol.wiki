@@ -57,25 +57,83 @@ local n, err = gridfs:remove(fields, continue_on_err, safe)
 
 ### :get
 
-bool = gridfs:get(file_handler, fields)
+Writes the first matching file to `file_handle`. This API will malloc a buffer in file size in memory.
 
-Writes first object matches fields into file_handler. This API will malloc a buffer in file size in memory.
+__Parameters__
+
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+file_handle|An open file handle|none|Yes|
+fields|Fields to search for|none|Yes|
+
+__Returns__
+
+On success returns True, otherwise False.
+
+```lua
+local bool = gridfs:get(file_handle, fields)
+```
 
 ### :insert
 
-n, err = gridfs:insert(file_handler, meta, safe)
+Insert a Grid FS file object.
 
-Returns 0 for success, or nil with error message.
+__Parameters__
 
-file_handler is file handler returned by io:open().
-meta is a table include _id, filename, chunkSize, contentType, aliases, metadata or anything the user wants to store. Default meta.filename is the object id in string.
-safe can be a boolean or integer, defaults to 0. If 1, the program will issue a cmd getlasterror to server to query the result. If false, return value n would always be -1
-gridfs_file, err = gridfs:new(meta)
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+file_handle|A file handle returned from `io.open`|none|Yes|
+meta|A file metatable (see below)|meta.filename|No|
+safe|Issues a cmd getlasterror|0|No|
 
-Returns a new gridfs file object, or nil with error message.
+__Meta__
 
-meta is a table include _id, filename, chunkSize, contentType, aliases, metadata or anything the user wants to store. Default meta.filename is the object id in string.
+The meta table can contain any additional information related to the file.
 
+ - _id
+ - filename
+ - chunkSize
+ - contentType
+ - aliases
+ - metadata (user data)
+
+__Returns__
+
+On success 0, or nil with error message.
+
+```lua
+local file_handle = io.open('some/file/path')
+local n, err = gridfs:insert(file_handle, meta, safe)
+```
+
+### :new
+
+Creates a new Grid FS object.
+
+__Parameters__
+
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+meta|A file metatable (see below)|meta.filename|Yes|
+
+__Meta__
+
+The meta table can contain any additional information related to the file.
+
+ - _id
+ - filename
+ - chunkSize
+ - contentType
+ - aliases
+ - metadata (user data)
+
+__Returns__
+
+A gridfs file object, or nil with error message
+
+```lua
+local gridfs_file, err = gridfs:new(meta)
+```
 
 ## Grid FS File Object
 

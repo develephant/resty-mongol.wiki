@@ -2,7 +2,7 @@ Each Mongo document contains a special __Object ID__ object (`_id`).
 
 ### :tostring
 
-The object id string representation
+The object id string representation.
 
 __Parameters__
 

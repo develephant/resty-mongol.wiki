@@ -12,6 +12,8 @@ None
 
 __Returns__
 
+Current index, and cursor item
+
 ```lua
 local index, item = cursor:next()
 ```

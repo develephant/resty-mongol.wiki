@@ -78,6 +78,9 @@ local batch =
   { q={ age={["$gt"] = 30} }, u={selected=true}, upsert=[Boolean], multi=[Boolean] }
 }
 ```
+
+See Also: [[Update|:update]]
+
 __Returns__
 
 Update result document as described in Mongo docs, or nil and error message.

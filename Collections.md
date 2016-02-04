@@ -66,6 +66,17 @@ __Parameters__
 |ordered|Execute the operations in the order they are given|?|No|
 |writeConcern|a write concern document {w=, j=, etc}|none|No|
 
+__Queries__
+
+For batch queries include the following table structure for each entry:
+
+```lua
+local batch = 
+{
+  { q={name="Chris"}, u={name="Jim"}, upsert=[Boolean], multi=[Boolean] },
+  { q={ age={["$gt"] = 30} }, u={selected=true}, upsert=[Boolean], multi=[Boolean] }
+}
+```
 __Returns__
 
 Update result document as described in Mongo docs, or nil and error message.
@@ -102,6 +113,20 @@ local rows, err = collection:delete( selector, singleRemove, safe )
 
 ## Get
 
+### :find
+
+Find a single document.
+
+__Parameters__
+
+|Name|Description|Default|Required|
+|query|The document query (table)|none|Yes|
+|returnfields|The fields to filter (table)|none|No
+
+__Returns__
+
+A single element array, or nil.
+
 ### :query
 
 Performs a document search query. This method _does not_ return a Cursor.
@@ -136,6 +161,6 @@ for _, doc in ipairs( docs ) do
 end
 ```
 
-## Find
+__See Also: [[Cursors|Cursors]]__
 
 ## Aggregation

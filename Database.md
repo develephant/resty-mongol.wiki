@@ -1,5 +1,7 @@
 You will need a Mongo database connection object for these methods. See [Connection](Connection).
 
+[TOC]
+
 ## Collections
 
 ### :listCollections

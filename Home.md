@@ -15,3 +15,13 @@ Dependencies
 __OR__
 
 [LuaJIT](http://luajit.org) and [ngx_lua 0.5.0rc5 or better](https://github.com/chaoslawful/lua-nginx-module/tags).
+
+Usage Guide
+-----------
+
+[[Connecting to Mongo|Connection]]
+[[Databases|Database]]
+[[Collections|Collections]]
+[[Cursors|Cursors]]
+[[Object IDs|ObjectId]]
+[[Grid FS|Grid FS]]

@@ -1,6 +1,6 @@
 These methods require a cursor object. See [[Collections|Collections#cursor]].
 
-## Traversing
+## Advancing
 
 ### :next
 
@@ -13,12 +13,12 @@ None
 __Returns__
 
 ```lua
-
+local index, item = cursor:next()
 ```
 
 ### :limit
 
-Limits the number of results returned.
+Limits the number of cursor results.
 
 __Parameters__
 
@@ -36,7 +36,7 @@ cursor:limit( amount )
 
 ### :sort
 
-Sorted by given field and size.
+Sorts cursor by given field and size.
 
 __Parameters__
 
@@ -67,4 +67,24 @@ A sorted table array.
 
 ```lua
 local results = cursor:sort( field, size )
+```
+
+## Looping
+
+### :pairs
+
+A wrapper around cursor:next() that works in a generic for loop.
+
+__Parameters__
+
+None
+
+__Returns__
+
+Iterator function
+
+```lua
+for index, item in cursor:pairs() do
+  print( index, item )
+end
 ```

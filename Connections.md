@@ -8,7 +8,7 @@ __Parameters__
 
 |Name|Description|Default|Required|
 |----------|-----------|-------|--------|
-|host|The mongod host address|localhost|No|
+|host|The mongod host address|"localhost"|No|
 |port|The mongod port number|27017|No|
 
 __Returns:__

@@ -1,6 +1,4 @@
-You will need a Mongo database connection object for these methods. See [Connection](Connection).
-
-[[TOC]]
+You will need a Mongo database connection object for these methods. See [[Connection|Connection]].
 
 ## Collections
 

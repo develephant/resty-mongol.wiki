@@ -71,6 +71,7 @@ __Queries__
 For batch queries include the following table structure for each entry:
 
 ```lua
+--== q=query | u=update
 local batch = 
 {
   { q={name="Chris"}, u={name="Jim"}, upsert=[Boolean], multi=[Boolean] },
@@ -120,8 +121,9 @@ Find a single document.
 __Parameters__
 
 |Name|Description|Default|Required|
+|----|-----------|-------|--------|
 |query|The document query (table)|none|Yes|
-|returnfields|The fields to filter (table)|none|No
+|returnfields|The fields to filter (table)|none|No|
 
 __Returns__
 

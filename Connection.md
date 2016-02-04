@@ -1,8 +1,8 @@
-Requring the module will return a function that creates a Mongo __connection object__ when called:
+Requring the module will return a function that creates a MongoDB __object__ when called:
 
 ```lua
 local mongol = require "resty.mongol"
-local connection = mongol() -- return a connection object
+local mongo = mongol() -- return a connection object
 ```
 
 Connection
@@ -16,15 +16,15 @@ __Parameters__
 
 |Name|Description|Default|Required|
 |----------|-----------|-------|--------|
-|host|The mongod host address|"localhost"|No|
-|port|The mongod port number|27017|No|
+|host|The MongoDB host address|"localhost"|No|
+|port|The MongoDB port number|27017|No|
 
 __Returns__
 
 On success returns 1, or nil and error message.
 
 ```lua
-local ok, err = conn:connect( host, port )
+local ok, err = mongo:connect( host, port )
 ```
 
 ### :databases
@@ -46,7 +46,7 @@ A Lua table describing databases on the server.
 |`databases.sizeOnDisk`|Number|
 
 ```lua
-local ok, err = conn:connect( host, port )
+local dbs = mongo:databases()
 ```
 ### :set_db_handle
 

@@ -1,0 +1,1 @@
+These methods require a collection object. See [[Databases|Databases#:get_col]].

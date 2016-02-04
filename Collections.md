@@ -136,8 +136,8 @@ Limit or show fields by providing a table file flags:
 
 |Flag|Action|
 |----|------|
-|<field>=0|Hide field|
-|<field>=1|Show field|
+|\<field\>=0|Hide field|
+|\<field\>=1|Show field|
 
 ```lua
 -- The following filter will only show the username and country fields.

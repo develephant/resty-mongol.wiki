@@ -31,7 +31,10 @@ __Returns__
 A list of gridfs file objects.
 
 ```lua
-local gridfs_file = gridfs:find( fields )
+local gridfs_files = gridfs:find( fields )
+for _, file in ipairs( gridfs_files ) do
+  print( file._id )
+end
 ```
 
 ### :remove
@@ -52,9 +55,13 @@ Number of files been deleted, or nil with error message
 local n, err = gridfs:remove(fields, continue_on_err, safe)
 ```
 
+### :get
+
 bool = gridfs:get(file_handler, fields)
 
 Writes first object matches fields into file_handler. This API will malloc a buffer in file size in memory.
+
+### :insert
 
 n, err = gridfs:insert(file_handler, meta, safe)
 
@@ -72,6 +79,8 @@ meta is a table include _id, filename, chunkSize, contentType, aliases, metadata
 
 ## Grid FS File Object
 
+### :read
+
 n, err = gridfs_file:read(size, offset)
 
 Returns number of bytes read from mongodb, or nil with error message.
@@ -83,9 +92,14 @@ Returns number of bytes written into mongodb, or nil with error message.
 
 offset is the file offset(should not beyond the end of the file), starting from 0.
 size is the number of bytes to be written.
+
+### :flush
+
 gridfs_file:flush()
 
 Flushes cached data in memory to the database. Should always be called at the end of a file write.
+
+### :update_md5
 
 bool, err = gridfs_file:update_md5()
 

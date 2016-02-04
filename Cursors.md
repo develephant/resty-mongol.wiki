@@ -1,1 +1,1 @@
-These methods require a cursor object. See [[Collections|Collections#:find]].
+These methods require a cursor object. See [[Collections|Collections#cursor]].

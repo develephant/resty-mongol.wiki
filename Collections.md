@@ -13,6 +13,7 @@ __Page contents:__
  - [[find|Collections#find]]
  - [[getmore|Collections#getmore]]
  - [[kill_cursors|Collections#kill_cursors]]
+ - [[aggregate|Collections#aggregate]]
 
 
 ## Add

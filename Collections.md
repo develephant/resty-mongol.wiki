@@ -1,17 +1,17 @@
 You will need a collection object for these methods. See [:get_col()](Database#get_col).
 
-## Insert
+## Add
 
 ### :insert
 
-Insert a document or documents.
+Add a new document or documents.
 
 __Parameters__
 
 |Name|Description|Default|Required|
 |----|-----------|-------|--------|
 |documents|A table array of documents (tables)|none|Yes|
-|continue_on_error|processing ignores any doc insertion errors|none|No|
+|continue_on_error|Processing ignores any doc insertion errors|false|No|
 |safe|Issue a cmd `getlasterror` to server to query the result|false|No|
 
 __Returns__

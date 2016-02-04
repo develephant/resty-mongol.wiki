@@ -131,7 +131,7 @@ local record = res[1]
 
 ### :query
 
-Performs a document search query. This method _does not_ return a Cursor.
+Performs a document search query. This method _does not_ return a [[Cursor|Cursors]].
 
 __Parameters__
 

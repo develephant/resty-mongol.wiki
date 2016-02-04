@@ -192,3 +192,21 @@ local rows, err = collection:delete( selector, singleRemove, safe )
 ```
 
 ## Aggregation
+
+### :aggregate
+
+See mongo aggregation db command docs for more info.
+
+__Parameters__
+
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+|pipeline|Ordered list of aggregation pipeline functions|none|Yes|
+
+__Returns__
+
+A result document, or nil and error message.
+
+```lua
+local n, err = collection:aggregate( pipeline )
+```

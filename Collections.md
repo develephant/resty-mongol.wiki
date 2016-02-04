@@ -130,6 +130,20 @@ __Parameters__
 |query|The document query (table)|none|Yes|
 |returnfields|The fields to filter (table)|none|No|
 
+__Return Fields__
+
+Limit or show fields by providing a table file flags:
+
+0 = hide field
+1 = show field
+
+```lua
+-- The following settings will only show the username and country fields.
+{ username=1, country=1 }
+-- The following settings will show all fields except age.
+{ age = 0 }
+```
+
 __Returns__
 
 A single element array, or nil.

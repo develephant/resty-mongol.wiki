@@ -112,7 +112,7 @@ __Parameters__
 |Name|Description|Default|Required|
 |----------|-----------|-------|--------|
 |msec|The socket keep-alive in milliseconds|30000|No|
-|pool_size|The size of the keep-alive socket pool|none|No|
+|pool_size|The size of the keep-alive socket pool|?|No|
 
 __Returns__
 
@@ -183,3 +183,7 @@ None
 __Returns__
 
 Nothing
+
+```lua
+mongo:shutdown()
+```

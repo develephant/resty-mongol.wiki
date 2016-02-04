@@ -2,9 +2,21 @@
 
 ## Grid FS Object
 
-gridfs_file = gridfs:find_one(fields)
+### :find_one
 
-Returns a gridfs file object.
+__Parameters__
+
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+fields|Unknown usage|?|Yes|
+
+__Returns__
+
+A gridfs file object.
+
+```lua
+local gridfs_file = gridfs:find_one( fields )
+```
 
 gridfs_file = gridfs:find(fields)
 

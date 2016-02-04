@@ -136,13 +136,13 @@ Limit or show fields by providing a table file flags:
 
 |Flag|Action|
 |----|------|
-|0|Hide field|
-|1|Show field|
+|<field>=0|Hide field|
+|<field>=1|Show field|
 
 ```lua
--- The following settings will only show the username and country fields.
+-- The following filter will only show the username and country fields.
 { username=1, country=1 }
--- The following settings will show all fields except age.
+-- The following filter will show all fields except age.
 { age = 0 }
 ```
 

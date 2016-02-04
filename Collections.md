@@ -4,6 +4,9 @@ __Page contents:__
 
  - [[insert|Collections#insert]]
  - [[update|Collections#update-1]]
+ - [[update_all|Collections#update_all]]
+ - [[find_one|Collections#find]]
+ - [[query|Collections#query]]
 
 ## Add
 

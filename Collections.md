@@ -163,7 +163,65 @@ for _, doc in ipairs( docs ) do
 end
 ```
 
-__See Also: [[Cursors|Cursors]]__
+## Cursor
+
+### :find
+
+Returns a collection cursor object.
+
+__Parameters__
+
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+|query|A document query (table)|none|Yes|
+|returnfields|A table with field flags (see below)|none|No|
+|num_each_query|Amount of records per cursor advance|100|No|
+
+__Returns__
+
+A document query cursor.
+
+```lua
+local cursor = collection:find( query, returnfields, num_each_query )
+```
+
+### :getmore
+
+Get more records from an existing cursor.
+
+__Parameters__
+
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+|cursorID|8 byte string representing the cursor|none|Yes|
+|numberToReturn|Number of results to return|-1|No|
+|offset_i|Start table numbering from offset|1|No|
+
+__Returns__
+
+More records.
+
+```lua
+local res = collection:getmore( cursorID, numberToReturn, offset_i )
+```
+
+### :kill_cursors
+
+Clear and release cursor(s).
+
+__Parameters__
+
+|Name|Description|Default|Required|
+|----|-----------|-------|--------|
+|cursor_ids|8 byte string representing the cursor(s) (table)|none|Yes|
+
+__Returns__
+
+Nothing
+
+```lua
+collection:kill_cursors( cursor_ids )
+```
 
 ## Remove
 

@@ -1,8 +1,8 @@
 Requring the module will return a function that creates a Mongo __object__ when called:
 
 ```lua
-local mongol = require "resty-mongol"
-local mongo = mongol() -- return a connection object
+local mongol = require("resty-mongol")
+local mongo = mongol:new() -- return a connection object
 ```
 
 __Methods:__

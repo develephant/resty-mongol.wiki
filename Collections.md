@@ -5,7 +5,7 @@ __Methods:__
  - [[insert|Collections#insert]]
  - [[update|Collections#update-1]]
  - [[update_all|Collections#update_all]]
- - [[find_one|Collections#find]]
+ - [[find_one|Collections#find_one]]
  - [[query|Collections#query]]
  - [[delete|Collections#delete]]
  - [[count|Collections#count]]

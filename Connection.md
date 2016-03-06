@@ -9,7 +9,7 @@ __Methods:__
 
  - [[connect|Connection#connect]]
  - [[databases|Connection#databases]]
- - [[set_db_handle|Connection#set_db_handle]]
+ - [[new_db_handle|Connection#new_db_handle]]
  - [[close|Connection#close]]
  - [[set_timeout|Connection#set_timeout]]
  - [[set_keepalive|Connection#set_keepalive]]
@@ -65,7 +65,7 @@ for _, db in ipairs( dbs ) do
   ngx.say( db.name )
 end
 ```
-### :set_db_handle
+### :new_db_handle
 
 Select a Mongo database to use.
 

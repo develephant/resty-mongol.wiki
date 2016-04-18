@@ -27,7 +27,7 @@ __Parameters__
 |Name|Description|Default|Required|
 |----|-----------|-------|--------|
 |documents|A table array of documents (tables)|none|Yes|
-|continue_on_error|Processing ignores any doc insertion errors|false|No|
+|continue_on_error|Processing ignores any doc insertion errors (Boolean Number)|0|No|
 |safe|Issue a cmd `getlasterror` to server to query the result|false|No|
 
 __Returns__
@@ -190,7 +190,7 @@ __Parameters__
 |Name|Description|Default|Required|
 |----|-----------|-------|--------|
 |selector|A document query (table)|none|Yes|
-|singleRemove|Only remove the first occurrence|false|No|
+|singleRemove|Only remove the first occurrence (boolean number)|0|No|
 |safe|Issue a cmd `getlasterror` to server to query the result|false|No|
 
 __Returns__

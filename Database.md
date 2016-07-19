@@ -11,7 +11,7 @@ __Methods:__
 
 ## Collections
 
-### :listCollections
+### :list_collections
 
 List the collections for the currently selected database.
 
@@ -24,7 +24,7 @@ __Returns__
 A table array of collections, or nil.
 
 ```lua
-local collections = db:listCollections()
+local collections = db:list_collections()
 for _, collection in ipairs( collections ) do
   print( collection.name )
 end
@@ -110,7 +110,7 @@ local gridfs = db:get_gridfs( fs )
 
 ## Maintenance
 
-### :dropDatabase
+### :drop_database
 
 Removes the selected database, and all related collections.
 
@@ -123,5 +123,5 @@ __Returns__
 Nothing
 
 ```lua
-db:dropDatabase()
+db:drop_database()
 ```

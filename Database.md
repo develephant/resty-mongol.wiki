@@ -2,12 +2,12 @@ You will need a Mongo database connection object for these methods. See [[Connec
 
 __Methods:__
 
- - [[listCollections|Database#listCollections]]
+ - [[list_collections|Database#list_collections]]
  - [[get_col|Database#get_col]]
  - [[add_user|Database#add_user]]
  - [[auth|Database#auth]]
  - [[get_gridfs|Database#get_gridfs]]
- - [[dropDatabase|Database#dropDatabase]]
+ - [[drop_database|Database#drop_database]]
 
 ## Collections
 
